@@ -1,24 +1,24 @@
 class K9s < Formula
   desc "Fast, async-first Kubernetes terminal UI written in Rust"
   homepage "https://github.com/ksc98/k9s"
-  version "0.1.16"
+  version "0.1.17"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.16/k9s-macos-arm64.tar.gz"
-      sha256 "2b051ecb2b7fe3b3417e32f7e4a5341a559f6533aa279581f758be828b810bc7"
+      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.17/k9s-macos-arm64.tar.gz"
+      sha256 "f8e757d20b469fe3a6cc7a41273e510e9916f94cae9e60e5a66509acc5c9da64"
     end
     on_intel do
-      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.16/k9s-macos-x86_64.tar.gz"
-      sha256 "161c750a9421b163c4c3e27a3372d9b132ae51705895802bea1eb56f8b4cd08a"
+      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.17/k9s-macos-x86_64.tar.gz"
+      sha256 "0c895c91bf34a07e2440ee13f26f3dbf4243f90d1382ee6f5c3589f4440f0134"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.16/k9s-linux-x86_64.tar.gz"
-      sha256 "069486386fbb08f3a13360e83645c50be0de1539934ecc0ca98a6bcf0cdf917e"
+      url "https://github.com/ksc98/homebrew-tap/releases/download/k9s-v0.1.17/k9s-linux-x86_64.tar.gz"
+      sha256 "4fe68994f13a929a1d66f3c05d26068981e3f7c03fad76d37f098f5f1fd3c9e4"
     end
   end
 
